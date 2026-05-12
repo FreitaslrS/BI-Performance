@@ -1,0 +1,92 @@
+name;state;department;Networkpointtype;Businessmodel;Typeofbusiness;District;Activateornot
+???????;SP;?????????;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-A001;SP;SP-W-SP1;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-A003;SP;SP-W-SP2;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-A005;SP;SP-W-SP1;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-A006;SP;SP-W-SP1;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-A008;SP;SP-W-SP2;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-A009;SP;SP-W-SP2;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-A011;SP;SP-Z-H002;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-A012;SP;SP-W-SP2;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-A015;SP;SP-W-SP1;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-A016;SP;SP-W-SP1;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-A017;SP;SP-W-SP2;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-A018;SP;SP-W-SP2;Ponto de rede;Vendas directas;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D006;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D008;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D022;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D023;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D027;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D028;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D032;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D033;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D034;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D035;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D036;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D041;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D042;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D043;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D047;SP;SP-W-SP2;Ponto de rede;Franchisado;Entrega de Pequenos Itens;Região 2 de São Paulo;Activar
+SP-R-D048;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D050;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D051;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D053;SP;SP-W-SP2;Ponto de rede;Franchisado;Entrega de Pequenos Itens;Região 2 de São Paulo;Activar
+SP-R-D055;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D057;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D058;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D061;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D065;SP;SP-Z-H002;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D068;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D070;SP;SP-Z-H004;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D073;SP;SP-Z-H004;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D076;SP;SP-Z-H004;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D078;SP;SP-Z-H004;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D092;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D093;SP;SP-Z-H004;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D097;SP;SP-Z-H004;Ponto de rede;Franchisado;Entrega de Pequenos Itens;Região 2 de São Paulo;Activar
+SP-R-D098;SP;SP-Z-H004;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D099;SP;SP-Z-H004;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D100;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D102;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D103;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D105;SP;SP-Z-H002;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D109;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D110;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D112;SP;SP-Z-H004;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D113;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D116;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D119;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D123;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D124;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D125;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D126;SP;SP-Z-H004;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D127;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D128;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D129;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D135;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D136;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D140;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D141;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D145;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D146;SP;SP-W-SP2;Ponto de rede;Franchisado;Entrega de Pequenos Itens;Região 2 de São Paulo;Activar
+SP-R-D149;SP;SP-W-SP1;Ponto de rede;Franchisado;Entrega de Pequenos Itens;Região 1 de São Paulo;Activar
+SP-R-D152;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D154;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D156;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D157;SP;SP-Z-H004;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D158;SP;SP-W-SP1;Ponto de rede;Franchisado;Entrega de Pequenos Itens;Região 1 de São Paulo;Activar
+SP-R-D159;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D165;SP;SP-Z-H005;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D166;SP;SP-Z-H006;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D167;SP;SP-Z-H007;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D168;SP;SP-Z-H008;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-D174;SP;SP-Z-H009;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-M001;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-M002;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 2 de São Paulo;Activar
+SP-R-M005;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-M006;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Coleta de Pequenos Itens";Região 2 de São Paulo;Activar
+SP-R-D016;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D175;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Coleta de Pequenos Itens";Região 2 de São Paulo;Activar
+SP-R-D044;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-D180;SP;SP-W-SP1;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Entrega de Grandes Itens";Região 1 de São Paulo;Activar
+SP-R-A010;SP;SP-W-SP2;Ponto de rede;Franchisado;"Entrega de Pequenos Itens,Coleta de Pequenos Itens";Região 2 de São Paulo;Activar
